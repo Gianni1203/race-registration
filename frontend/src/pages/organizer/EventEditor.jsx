@@ -3,7 +3,12 @@ import { useParams } from 'react-router-dom';
 import { events, REFUND_RULES, SIZES } from '../../data/mock.js';
 import { BackLink, PageHead } from '../../components/ui.jsx';
 
-const toLocal = (v) => (v ? new Date(v).toISOString().slice(0, 16) : '');
+// datetime-local 要的是當地時間，先扣掉時區差再轉字串
+const toLocal = (v) => {
+  if (!v) return '';
+  const d = new Date(v);
+  return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 16);
+};
 const blankGroup = () => ({ id: `n${Date.now()}`, name: '', distance: '半馬', quota: '', earlyPrice: '', price: '', minAge: 16, kit: '號碼布、晶片' });
 
 // W12 活動與組別編輯（M03 故事 2、3、5–11）

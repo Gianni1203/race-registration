@@ -14,6 +14,17 @@ npm run build    # 打包到 dist/
 npm run preview  # 預覽打包結果
 ```
 
+## 部署到 GitHub Pages
+
+```bash
+npm run deploy   # 打包並推到 gh-pages 分支
+```
+
+- 網址：https://gianni1203.github.io/race-registration/
+- 第一次部署後，到 GitHub 的 Settings → Pages，Source 選「Deploy from a branch」，分支選 `gh-pages`、資料夾選 `/ (root)`。
+- `gh-pages` 分支由指令自動產生，不要手動修改，也不要合併到其他分支。
+- 網址是公開的，示意資料不要放真實個資。
+
 ## 頁面與網站地圖對照
 
 路由寫在 `src/App.jsx`，每一頁的檔案開頭都有註明對應的使用者故事。

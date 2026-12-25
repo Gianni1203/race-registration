@@ -95,7 +95,7 @@ export default function EventEditor() {
         <fieldset className="stack">
           <legend>組別</legend>
           {groups.map((g, i) => (
-            <div key={g.id} className="panel" style={{ background: 'var(--ground)' }}>
+            <div key={g.id} className="panel" style={{ background: 'var(--bg-2)' }}>
               <div className="page-head" style={{ marginBottom: 12 }}>
                 <h3>組別 {i + 1}</h3>
                 {groups.length > 1 && (

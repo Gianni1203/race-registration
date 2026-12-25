@@ -1,10 +1,11 @@
-import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom';
+import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext.jsx';
 
 // 報名者前台的外框（W01～W10）
 export default function SiteLayout() {
   const { role, user, switchRole, logout } = useAuth();
   const navigate = useNavigate();
+  const isHome = useLocation().pathname === '/'; // 首頁主視覺要滿版，自己管寬度
 
   return (
     <>
@@ -57,8 +58,14 @@ export default function SiteLayout() {
       <div className="demo-note">
         <div className="container">目前為示意資料，尚未串接後端。</div>
       </div>
-      <main className="container">
-        <Outlet />
+      <main>
+        {isHome ? (
+          <Outlet />
+        ) : (
+          <div className="container">
+            <Outlet />
+          </div>
+        )}
       </main>
       <footer className="site-footer">
         <div className="container">路跑報名平台｜團隊專題 #B-3</div>

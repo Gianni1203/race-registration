@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import { REFUND_RULES } from '../data/mock.js';
 import { currentPrice, eventStatus, findEvent, formatDate, formatDateTime, groupStatus, money, remaining } from '../lib/format.js';
 import { BackLink, Badge, EmptyState } from '../components/ui.jsx';
+import Cover from '../components/Cover.jsx';
 
 // W02 活動詳情（M02 故事 4–6、M05 故事 4 剩餘名額）
 export default function EventDetail() {
@@ -15,6 +16,7 @@ export default function EventDetail() {
   return (
     <div className="page">
       <BackLink to="/">回活動列表</BackLink>
+      <Cover name={event.cover} className="detail-cover" eager />
       <div className="stack" style={{ gap: 8 }}>
         <Badge tone={s.tone}>{s.label}</Badge>
         <h1>{event.name}</h1>

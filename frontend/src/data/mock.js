@@ -26,6 +26,7 @@ export const REFUND_RULES = [
 export const events = [
   {
     id: 'e1',
+    cover: 'taoyuan', // 對應 src/assets/images/taoyuan.*
     name: '2027 桃園埤塘春季路跑',
     organizer: '桃園市路跑協會',
     city: '桃園市',
@@ -45,6 +46,7 @@ export const events = [
   },
   {
     id: 'e2',
+    cover: 'taichung', // 對應 src/assets/images/taichung.*
     name: '2027 台中花博城市馬拉松',
     organizer: '台中運動推廣基金會',
     city: '台中市',
@@ -63,6 +65,7 @@ export const events = [
   },
   {
     id: 'e5',
+    cover: 'kaohsiung', // 對應 src/assets/images/kaohsiung.*
     name: '2027 高雄港灣城市路跑',
     organizer: '高雄港都運動協會',
     city: '高雄市',
@@ -81,6 +84,7 @@ export const events = [
   },
   {
     id: 'e3',
+    cover: 'hualien', // 對應 src/assets/images/hualien.*
     name: '2027 花蓮太平洋縱谷路跑',
     organizer: '花蓮縱谷運動協會',
     city: '花蓮縣',
@@ -98,6 +102,7 @@ export const events = [
   },
   {
     id: 'e4',
+    cover: 'taipei', // 對應 src/assets/images/taipei.*
     name: '2027 台北河濱冬季路跑',
     organizer: '台北河濱跑者聯盟',
     city: '台北市',

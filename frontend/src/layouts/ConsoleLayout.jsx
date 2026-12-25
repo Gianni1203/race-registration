@@ -31,7 +31,7 @@ export default function ConsoleLayout({ area }) {
             {menu.title}
           </Link>
           <nav className="site-nav" aria-label="帳號">
-            <span className="small" style={{ color: '#e8ebec', padding: '0 8px' }}>
+            <span className="small" style={{ color: 'var(--fg-soft)', padding: '0 8px' }}>
               {user?.name}
             </span>
             {area === 'organizer' && (

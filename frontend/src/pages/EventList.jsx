@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { CITIES, DISTANCES, events } from '../data/mock.js';
 import { eventStatus, formatDate, shortDate } from '../lib/format.js';
 import { Badge, EmptyState } from '../components/ui.jsx';
+import Cover from '../components/Cover.jsx';
 
 const PAGE_SIZE = 6;
 
@@ -32,11 +33,15 @@ export default function EventList() {
   const reset = () => setPage(1);
 
   return (
-    <div className="page">
-      <div className="stack" style={{ gap: 6 }}>
-        <h1>找一場路跑</h1>
-        <p className="muted">搜尋活動名稱，或用地區、日期、里程數篩選。</p>
-      </div>
+    <>
+      <Cover name="hero" className="hero" eager>
+        <div className="container">
+          <h1>找一場路跑</h1>
+          <p>名額先為你保留 10 分鐘，再慢慢付款。</p>
+        </div>
+      </Cover>
+      <div className="container">
+        <div className="page" style={{ paddingTop: 0 }}>
 
       <form className="panel stack" role="search" onSubmit={(e) => e.preventDefault()}>
         <label className="field">
@@ -106,9 +111,9 @@ export default function EventList() {
             const s = eventStatus(e);
             return (
               <article className="event-card" key={e.id}>
-                <div className="event-cover">
+                <Cover name={e.cover} className="event-cover">
                   <span className="date">{shortDate(e.eventDate)}</span>
-                </div>
+                </Cover>
                 <div className="event-body">
                   <Badge tone={s.tone}>{s.label}</Badge>
                   <h3>
@@ -124,7 +129,7 @@ export default function EventList() {
                       </span>
                     ))}
                   </div>
-                  <Link className={`btn ${s.key === 'open' ? 'btn-primary' : 'btn-quiet'}`} to={`/events/${e.id}`}>
+                  <Link className={`btn ${s.key === 'open' ? 'btn-outline' : 'btn-quiet'}`} to={`/events/${e.id}`}>
                     查看活動
                   </Link>
                 </div>
@@ -143,6 +148,8 @@ export default function EventList() {
           ))}
         </nav>
       )}
-    </div>
+        </div>
+      </div>
+    </>
   );
 }

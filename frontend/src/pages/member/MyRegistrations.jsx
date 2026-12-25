@@ -70,7 +70,7 @@ export default function MyRegistrations() {
                     {formatDate(event.eventDate)}
                     {o.shown === 'paid' && (
                       <>
-                        ｜參賽號碼 <strong className="num" style={{ fontSize: 18, color: 'var(--ink)' }}>{o.bib}</strong>
+                        ｜參賽號碼 <strong className="num" style={{ fontSize: 18, color: 'var(--fg)' }}>{o.bib}</strong>
                       </>
                     )}
                     {o.shown === 'pending' && (

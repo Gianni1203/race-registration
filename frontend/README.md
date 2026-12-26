@@ -58,7 +58,7 @@ npm run deploy   # 打包並推到 gh-pages 分支
 
 ## 更換圖片
 
-圖片放進 `src/assets/images/`，檔名對了就會自動套用，webp、jpg、png 都可以。沒有圖時會顯示程式畫的夜間道路。
+圖片放進 `src/assets/images/`，檔名對了就會自動套用，webp、jpg、png 都可以。沒有圖時會顯示程式畫的清晨道路。
 
 | 檔名 | 用在哪裡 | 比例 |
 | --- | --- | --- |

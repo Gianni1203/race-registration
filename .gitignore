@@ -28,5 +28,6 @@ Thumbs.db
 .idea/
 
 # Claude Code
-.claude/
+.claude/*
+!.claude/skills/
 
